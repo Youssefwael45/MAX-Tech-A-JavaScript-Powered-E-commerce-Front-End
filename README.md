@@ -9,7 +9,8 @@ A complete multi-page storefront for a computer and tech store.
 It has product filtering, a working cart with live totals, product options that change the price, real-time form validation, and a smart checkout form.
 Everything runs client-side in **HTML, CSS and JavaScript/jQuery**.
 
-### 🔗 [Live Demo](https://youssefwael45.github.io/MAX-Tech-A-JavaScript-Powered-E-commerce-Front-End/)
+### ▶️ Run locally
+Clone the repo and open `index.html` in a browser. No build step needed.
 
 ---
 
